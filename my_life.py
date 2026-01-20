@@ -1,0 +1,1 @@
+print("its pretty good trust :3")
